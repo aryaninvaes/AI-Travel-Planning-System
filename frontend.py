@@ -108,7 +108,7 @@ html, body, .stApp {
     transition: all 0.2s;
 }
 .dest-chip:hover { background: #1a2e47; border-color: #3a7bd5; color: #fff; }
-
+//this is good
 /* ── Generate button ── */
 div[data-testid="stButton"] > button {
     background: linear-gradient(135deg, #1a6bbf 0%, #0d4a8a 50%, #0a3d75 100%) !important;
